@@ -1,8 +1,10 @@
 # Build Spec — Guided Self-Service: Accounting support — Invoice
 
-> Internal build spec for a Guided Self-Service (GSS) flow that fronts the
-> **Accounting support: Invoice** record producer. Source of truth for the
-> producer logic is the catalog update set analysed for this work.
+> Deep-dive on the **Invoice** branch of the master triage playbook
+> ([`gss-master-playbook.md`](./gss-master-playbook.md)). In the master flow this
+> branch is reached via Accounting → "Invoice follow-up". This document is the
+> source of truth for the Invoice producer's field logic and pre-fill mapping;
+> the playbook structure in §4 is the local view of that single branch.
 
 ## 1. Goal & design principle
 
